@@ -1,0 +1,22 @@
+{
+  "get": "fixtures",
+  "errors": [],
+  "results": 3,
+  "response": [
+    {
+      "fixture": {"id": 9001, "referee": "A. Example, Country", "date": "2024-08-16T20:00:00+01:00", "status": {"long": "Match Finished", "short": "FT"}},
+      "league": {"id": 39, "season": 2024},
+      "teams": {"home": {"id": 101, "name": "Alpha FC"}, "away": {"id": 102, "name": "Beta United"}}
+    },
+    {
+      "fixture": {"id": 9002, "referee": null, "date": "2024-08-24T15:00:00+01:00", "status": {"long": "Match Finished", "short": "FT"}},
+      "league": {"id": 39, "season": 2024},
+      "teams": {"home": {"id": 102, "name": "Beta United"}, "away": {"id": 103, "name": "Gamma Town"}}
+    },
+    {
+      "fixture": {"id": 9003, "referee": "B. Sample", "date": "2024-08-31T17:30:00+00:00", "status": {"long": "Match Finished After Extra Time", "short": "AET"}},
+      "league": {"id": 39, "season": 2024},
+      "teams": {"home": {"id": 103, "name": "Gamma Town"}, "away": {"id": 101, "name": "Alpha FC"}}
+    }
+  ]
+}

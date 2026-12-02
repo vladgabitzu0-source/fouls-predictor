@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fouls"
+version = "0.1.0"
+description = "Player fouls prediction from historical match statistics"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["httpx==0.29.0"]
+
+[project.optional-dependencies]
+analysis = ["numpy==2.5.5"]
+dev = ["pytest==9.2.0", "numpy==2.5.5"]
+
+[project.scripts]
+fouls = "fouls.__main__:entry"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

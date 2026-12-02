@@ -1,0 +1,9 @@
+{
+  "get": "fixtures/statistics",
+  "errors": [],
+  "results": 2,
+  "response": [
+    {"team": {"id": 101, "name": "Alpha FC"}, "statistics": [{"type": "Shots on Goal", "value": 4}, {"type": "Fouls", "value": 5}]},
+    {"team": {"id": 102, "name": "Beta United"}, "statistics": [{"type": "Shots on Goal", "value": 2}, {"type": "Fouls", "value": null}]}
+  ]
+}
